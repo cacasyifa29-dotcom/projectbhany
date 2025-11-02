@@ -6,8 +6,58 @@
   <title>salsa.tasty — SATRIAgor</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Tambahan untuk halaman pembuka */
+    .intro {
+      background-color: #c62828;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .intro h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .intro p {
+      max-width: 700px;
+      margin: 10px auto 30px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .intro button {
+      background: white;
+      color: #c62828;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    .intro button:hover {
+      background: #ffebee;
+      transform: scale(1.05);
+    }
+  </style>
 </head>
 <body>
+
+<!-- HALAMAN PEMBUKA -->
+<section class="intro" id="welcome">
+  <h1>Welcome to My Dapur Salsa</h1>
+  <div style="font-size:2rem;">🍳</div>
+  <p>Selamat datang di Dapur Salsa! Usaha kecil ini aku mulai sendiri dari hobi masak sederhana, 
+  sampai akhirnya berkembang jadi tempat makan dengan cita rasa khas rumahan. 
+  Setiap menu dibuat dengan cinta, bahan segar, dan resep rahasia ala Salsa!</p>
+  <button onclick="document.querySelector('#home').scrollIntoView({behavior:'smooth'})">Telusuri</button>
+</section>
 
 <header>
   <div class="brand">SALSA.tasty</div>
@@ -148,6 +198,63 @@
   </div>
 </section>
 
+<!-- TENTANG KAMI / BIODATA SALSA -->
+<section class="about" id="about">
+  <div class="about-container">
+    <div class="about-photo">
+      <!-- Ganti 'foto-salsa.jpg' dengan nama file fotomu nanti -->
+      <img src="foto-salsa.jpg" alt="Foto Salsabila Bhany Rasyifa">
+    </div>
+    <div class="about-text">
+      <h2>Tentang Saya</h2>
+      <p>
+        Hai! Nama aku <strong>Salsabila Bhany Rasyifa</strong>, lahir pada 
+        <strong>18 Agustus 2006</strong>.  
+        Aku memulai “Dapur Salsa” dari hobi sederhana yaitu memasak.  
+        Awalnya cuma suka coba-coba resep di rumah, tapi dari situ aku sadar 
+        kalau masak bisa jadi cara buat berbagi kebahagiaan dan cinta ke orang lain.  
+        Sekarang hobi itu jadi usaha kecil yang terus aku kembangin dengan sepenuh hati! ❤️
+      </p>
+
+      <div class="biodata">
+        <h3>Biodata Singkat</h3>
+        <ul>
+          <li><strong>Nama:</strong> Salsabila Bhany Rasyifa</li>
+          <li><strong>Tanggal Lahir:</strong> 18 Agustus 2006</li>
+          <li><strong>Asal:</strong> Solo, Indonesia</li>
+          <li><strong>Hobi:</strong> Memasak & berkreasi menu baru</li>
+          <li><strong>Motivasi:</strong> Menyebarkan rasa bahagia lewat makanan yang sehat & lezat</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="activities">
+  <h2>Aktivitas Saya</h2>
+  <p class="section-subtitle">Beberapa hal yang aku lakukan di luar perkuliahan.</p>
+  
+  <div class="activity-grid">
+    <div class="activity-card">
+      <img src="cookies.jpg" alt="Bisnis Cookies">
+      <h3>Bisnis Cookies</h3>
+      <p>Jualan kue kering di waktu luang, biasanya dititip di beberapa kafe.</p>
+    </div>
+
+    <div class="activity-card">
+      <img src="bem.jpg" alt="Organisasi BEM">
+      <h3>Organisasi BEM</h3>
+      <p>Ikut organisasi BEM buat ngisi waktu dan nambah pengalaman baru.</p>
+    </div>
+
+    <div class="activity-card">
+      <img src="temen.jpg" alt="Have Fun">
+      <h3>Have Fun</h3>
+      <p>Tetap seru bareng temen, nongkrong, dan nugas bareng ala anak kuliah.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div>© <strong>NASGOR.COM</strong> — Dibuat dengan cinta seorang salsa❤</div>
 </footer>
@@ -161,11 +268,14 @@
     });
   });
 
-  // smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(link=>{
-    link.addEventListener('click',e=>{
-      e.preventDefault();
-      document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+  // smooth scroll semua link termasuk tombol Telusuri
+  document.querySelectorAll('a[href^="#"], button[onclick]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = link.getAttribute('onclick')?.match(/#\w+/);
+      if (target) {
+        e.preventDefault();
+        document.querySelector(target[0]).scrollIntoView({behavior:'smooth'});
+      }
     });
   });
 
