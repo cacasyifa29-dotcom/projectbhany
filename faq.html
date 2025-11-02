@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ — SALSA.tasty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">SALSA.tasty</div>
+  <nav aria-label="Navigasi utama">
+    <a href="index.html#home">Beranda</a>
+    <a href="index.html#menu">Menu</a>
+    <a href="index.html#video">Video</a>
+    <a href="index.html#contact">Kontak</a>
+    <a href="faq.html" class="active">FAQ</a>
+  </nav>
+</header>
+
+<!-- BAGIAN FAQ -->
+<section class="faq" id="faq">
+  <h2 style="text-align:center;margin-bottom:28px;">❓ Pertanyaan yang Sering Diajukan</h2>
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">Apakah NASGOR.COM menggunakan bahan organik?</button>
+      <div class="faq-answer">
+        <p>Ya! Kami menggunakan bahan segar dan organik dari petani lokal untuk menjaga cita rasa dan kesehatan pelanggan.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Apakah bisa pesan untuk acara besar?</button>
+      <div class="faq-answer">
+        <p>Tentu! Kami menerima pesanan dalam jumlah besar untuk acara kantor, ulang tahun, maupun katering.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Apakah tersedia layanan antar?</button>
+      <div class="faq-answer">
+        <p>Ya, kami melayani pengantaran dalam area Bandung melalui kurir internal dan GoFood.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Bagaimana cara pembayaran?</button>
+      <div class="faq-answer">
+        <p>Kami menerima pembayaran melalui transfer bank, e-wallet (OVO, GoPay, DANA), dan tunai di tempat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© <strong>NASGOR.COM</strong> — Dibuat dengan cinta seorang salsa❤</div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.parentElement.classList.toggle('active');
+    });
+  });
+</script>
+
+</body>
+</html>

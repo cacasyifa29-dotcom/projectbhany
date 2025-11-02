@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>salsa.tasty — SATRIAgor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">SALSA.tasty</div>
+  <nav aria-label="Navigasi utama">
+    <a href="#home">Beranda</a>
+    <a href="#menu">Menu</a>
+    <a href="#video">Video</a>
+    <a href="#contact">Kontak</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="kicker">Healty Food</div>
+    <h1>Salgoreng — <span>Nasi Goreng Sehat</span></h1>
+    <p>Nasi goreng untuk yang ingin diet namun tetap nikmat — menggunakan <strong>nasi merah</strong>, bumbu ringan, dan topping sayur segar.</p>
+    <div class="cta-row">
+      <button class="btn" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">Lihat Menu</button>
+      <button class="btn secondary" onclick="document.querySelector('#video').scrollIntoView({behavior:'smooth'})">Tonton Video</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="spin-wrap">
+      <div class="rotating-badge">Best <small>NEW !!!</small></div>
+      <div class="rotating-plate">
+        <img src="nasi-rot1.jpg" alt="Nasi Goreng 1">
+      </div>
+    </div>
+    <div class="spin-wrap" style="width:220px;height:220px">
+      <div class="rotating-plate" style="width:160px;height:160px">
+        <img src="nasi-rot2.jpg" alt="Nasi Goreng 2" style="width:140px;height:140px;animation-duration:14s">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="menu-title">
+    <h2>top #3 Menu Andalan</h2>
+    <div class="menu-links">
+      <a href="#nasgor">Nasi Goreng</a>
+      <a href="#bakmi">Bakmi</a>
+      <a href="#kwetiaw">Kwetiaw</a>
+    </div>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card" id="nasgor">
+      <div class="circle-img"><img src="nasi-goreng.jpg" alt="Nasi Goreng"></div>
+      <h3>Nasi Goreng (Nasi Merah)</h3>
+      <div class="menu-desc">Pilihan sehat: nasi merah, sayur, telur, topping ayam suwir.</div>
+    </div>
+    <div class="menu-card" id="bakmi">
+      <div class="circle-img"><img src="bakmi-goreng.jpg" alt="Bakmi Goreng"></div>
+      <h3>Bakmi Goreng</h3>
+      <div class="menu-desc">Mi goreng gurih dengan sayuran segar.</div>
+    </div>
+    <div class="menu-card" id="kwetiaw">
+      <div class="circle-img"><img src="kwetiaw.jpg" alt="Kwetiaw"></div>
+      <h3>Kwetiaw Goreng</h3>
+      <div class="menu-desc">Tekstur lembut, bumbu meresap, aroma menggoda.</div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA + REVIEWS TikTok Style -->
+<section class="media-row" id="video">
+  <div class="video-wrap reveal">
+    <video controls poster="video-poster.jpg">
+      <source src="promo-nasgor.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video.
+    </video>
+  </div>
+
+  <div class="reviews-feed">
+    <h3>Ulasan Pelanggan</h3>
+
+    <div class="review-card"><img src="satria.jpg"><div><strong>salsa smart</strong><div class="stars">★★★☆☆</div><p>Makanannya enak, nasi merahnya pas buat diet tapi rasa tetap juara!</p></div></div>
+
+    <div class="review-card"><img src="hilman.jpg"><div><strong>salsa gemas</strong><div class="stars">★★★★☆</div><p>Pelayanan cepat, porsi pas. Recommended buat makan siang sehat.</p></div></div>
+
+    <div class="review-card"><img src="coy.jpg"><div><strong>salsa cute</strong><div class="stars">★★★★★</div><p>Rasanya enak, hangat pas sampai, dan tempatnya bersih banget!</p></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="info">
+    <h3>Hubungi NASGOR.COM</h3>
+    <p>Buka setiap hari pukul 09:00 - 21:00.</p>
+    <p>📍 Solo, Indonesia</p>
+    <p>📞 +62 812 3456 7890</p>
+    <p>✉ order.salsacantik@nasgor.com</p>
+  </div>
+
+  <div class="form">
+    <h3>Form Kontak</h3>
+    <form id="contactForm">
+      <input id="name" name="name" placeholder="Nama lengkap *" required>
+      <input id="email" name="email" type="email" placeholder="Email *" required>
+      <textarea id="message" name="message" rows="5" placeholder="Pesan / Pesanan *" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <h2 style="text-align:center;margin-bottom:28px;">❓ Pertanyaan yang Sering Diajukan</h2>
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">Apakah NASGOR.COM menggunakan bahan organik?</button>
+      <div class="faq-answer">
+        <p>Ya! Kami menggunakan bahan segar dan organik dari petani lokal untuk menjaga cita rasa dan kesehatan pelanggan.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Apakah bisa pesan untuk acara besar?</button>
+      <div class="faq-answer">
+        <p>Tentu! Kami menerima pesanan dalam jumlah besar untuk acara kantor, ulang tahun, maupun katering.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Apakah tersedia layanan antar?</button>
+      <div class="faq-answer">
+        <p>Ya, kami melayani pengantaran dalam area Bandung melalui kurir internal dan GoFood.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Bagaimana cara pembayaran?</button>
+      <div class="faq-answer">
+        <p>Kami menerima pembayaran melalui transfer bank, e-wallet (OVO, GoPay, DANA), dan tunai di tempat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© <strong>NASGOR.COM</strong> — Dibuat dengan cinta seorang salsa❤</div>
+</footer>
+
+<script>
+  // FAQ accordion toggle
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      item.classList.toggle('active');
+    });
+  });
+
+  // smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(link=>{
+    link.addEventListener('click',e=>{
+      e.preventDefault();
+      document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  // reveal on scroll for review cards
+  const cards = document.querySelectorAll('.review-card');
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add('visible');
+    });
+  },{threshold:0.2});
+  cards.forEach(c=>observer.observe(c));
+
+  // contact form
+  document.getElementById('contactForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    alert('Terima kasih! Pesanmu telah diterima.');
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
