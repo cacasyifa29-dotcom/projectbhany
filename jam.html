@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jam Real-Time Salsa</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #c62828;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding-top: 120px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+    #clock {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #c62828;
+      background-color: white;
+      display: inline-block;
+      padding: 16px 36px;
+      border-radius: 16px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>⏰ Jam Real-Time Dapur Salsa</h1>
+  <div id="clock">00:00:00</div>
+
+  <script>
+    function showTime() {
+      const now = new Date();
+      const time = now.toLocaleTimeString();
+      document.getElementById("clock").textContent = time;
+    }
+    setInterval(showTime, 1000);
+    showTime();
+  </script>
+
+</body>
+</html>
+

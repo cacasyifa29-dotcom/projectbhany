@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -62,12 +63,13 @@
 <header>
   <div class="brand">SALSA.tasty</div>
   <nav aria-label="Navigasi utama">
-    <a href="#home">Beranda</a>
-    <a href="#menu">Menu</a>
-    <a href="#video">Video</a>
-    <a href="#contact">Kontak</a>
-    <a href="#faq">FAQ</a>
-  </nav>
+  <a href="#home">Beranda</a>
+  <a href="#menu">Menu</a>
+  <a href="#video">Video</a>
+  <a href="#contact">Kontak</a>
+  <a href="#faq">FAQ</a>
+  <a href="promo.html">Promo</a> <!-- ✅ Tambahan untuk tugas nomor 1 -->
+</nav>
 </header>
 
 <!-- HERO -->
@@ -221,7 +223,7 @@
         <ul>
           <li><strong>Nama:</strong> Salsabila Bhany Rasyifa</li>
           <li><strong>Tanggal Lahir:</strong> 18 Agustus 2006</li>
-          <li><strong>Asal:</strong> Solo, Indonesia</li>
+          <li><strong>NIM :</strong> A12.2024.07155</li>
           <li><strong>Hobi:</strong> Memasak & berkreasi menu baru</li>
           <li><strong>Motivasi:</strong> Menyebarkan rasa bahagia lewat makanan yang sehat & lezat</li>
         </ul>
@@ -230,6 +232,8 @@
   </div>
 </section>
 
+ <!-- ✅ Tambahin script jam di sini -->
+  <script type="text/javascript" src="js/atur1.js"></script>
 <section class="activities">
   <h2>Aktivitas Saya</h2>
   <p class="section-subtitle">Beberapa hal yang aku lakukan di luar perkuliahan.</p>
@@ -256,8 +260,22 @@
 </section>
 
 <footer>
-  <div>© <strong>NASGOR.COM</strong> — Dibuat dengan cinta seorang salsa❤</div>
+  <div>
+    © <strong>NASGOR.COM</strong> — Dibuat dengan cinta seorang salsa❤
+    <span id="clock" style="margin-left:10px;font-weight:bold;"></span>
+  </div>
 </footer>
+
+<script>
+  function showTime() {
+    const now = new Date();
+    const time = now.toLocaleTimeString();
+    document.getElementById("clock").textContent = "| " + time;
+  }
+  setInterval(showTime, 1000);
+  showTime();
+</script>
+
 
 <script>
   // FAQ accordion toggle
@@ -295,5 +313,8 @@
     e.target.reset();
   });
 </script>
-</body>
-</html>
+    </style>
+  <!-- ✅ Tambah ini sebelum </head> -->
+  <script type="text/javascript" src="js/atur1.js"></script>
+</head>
+<body>
